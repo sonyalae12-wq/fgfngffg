@@ -1,7 +1,5 @@
 "use client";
 
-import dynamic from "next/dynamic";
-import { motion, useReducedMotion } from "framer-motion";
 import {
   missingAssets,
   projects,
@@ -9,19 +7,19 @@ import {
   testimonials,
 } from "@/lib/content";
 
-const HeroScene = dynamic(() => import("@/components/HeroScene"), {
-  ssr: false,
-  loading: () => <div className="scene-fallback">Loading cinematic scene...</div>,
-});
-
-const fadeUp = {
-  hidden: { opacity: 0, y: 22 },
-  show: { opacity: 1, y: 0 },
-};
+function HeroVisual() {
+  return (
+    <div className="hero-visual" aria-hidden="true">
+      <div className="orb orb-a" />
+      <div className="orb orb-b" />
+      <div className="glass-card glass-a" />
+      <div className="glass-card glass-b" />
+      <div className="grid-overlay" />
+    </div>
+  );
+}
 
 export default function HomePage() {
-  const reduceMotion = useReducedMotion();
-
   return (
     <main>
       <section className="missing-assets shell">
@@ -35,12 +33,8 @@ export default function HomePage() {
       </section>
 
       <section className="hero shell" id="hero">
-        <motion.div
+        <div
           className="hero-copy"
-          variants={fadeUp}
-          initial="hidden"
-          animate="show"
-          transition={{ duration: reduceMotion ? 0 : 0.7 }}
         >
           <p className="eyebrow">Alaa Jawhar / علاء جوهر</p>
           <h1>Creative systems that turn content into authority and growth.</h1>
@@ -57,10 +51,8 @@ export default function HomePage() {
             </a>
           </div>
           <div className="proof">16K+ Instagram followers • Trusted by creators and growth-focused brands</div>
-        </motion.div>
-        <div className="hero-scene" aria-hidden="true">
-          <HeroScene />
         </div>
+        <HeroVisual />
       </section>
 
       <section className="shell section" id="about">
@@ -84,16 +76,11 @@ export default function HomePage() {
         <p className="eyebrow">Services</p>
         <h2>Premium services for creators, startups, and growth-focused brands.</h2>
         <div className="cards-grid">
-          {services.map((service, index) => (
-            <motion.article
+          {services.map((service) => (
+            <article
               className="card"
               key={service.title}
-              initial="hidden"
-              whileInView="show"
-              viewport={{ once: true, amount: 0.2 }}
-              variants={fadeUp}
-              transition={{ delay: reduceMotion ? 0 : index * 0.06 }}
-            >
+                    >
               <h3>{service.title}</h3>
               <p>
                 <strong>What:</strong> {service.what}
@@ -107,7 +94,7 @@ export default function HomePage() {
               <p>
                 <strong>Why Alaa:</strong> {service.diff}
               </p>
-            </motion.article>
+            </article>
           ))}
         </div>
       </section>
@@ -203,7 +190,7 @@ export default function HomePage() {
           </button>
         </form>
         <div className="social-links">
-          <a href="https://www.instagram.com/alaejawhar1?igsh=M3FtamJrMGU1dnRy" target="_blank">
+          <a href="https://www.instagram.com/alaejawhar1?igsh=M3FtamJrMGU1dnRy" target="_blank" rel="noreferrer">
             Instagram
           </a>
           <a href="mailto:hello@alaajawhar.com">Email</a>
