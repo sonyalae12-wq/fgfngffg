@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DSES — Fiche d'Évaluation Fournisseur</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container">
+      <h1 class="header__title">Fiche d'Évaluation Fournisseur</h1>
+      <p class="header__subtitle">Digital Supplier Evaluation Sheet (DSES)</p>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ===== INTRODUCTION ===== -->
+    <section class="card intro-section">
+      <h2>Présentation</h2>
+      <p>
+        Ce formulaire digital permet d'évaluer objectivement les fournisseurs selon des critères
+        de performance prédéfinis. Chaque critère est pondéré afin de refléter son importance
+        relative dans la chaîne d'approvisionnement. Le résultat final détermine la catégorie
+        du fournisseur et la décision associée.
+      </p>
+      <p>
+        <strong>Avant de commencer l'évaluation, veuillez consulter attentivement le guide de notation ci-dessous.</strong>
+      </p>
+    </section>
+
+    <!-- ===== GUIDE DE NOTATION ===== -->
+    <section class="card guide-section" id="guideSection">
+      <h2>Guide de Notation</h2>
+      <p class="guide-intro">Consultez les barèmes ci-dessous pour attribuer une note objective à chaque critère.</p>
+
+      <div class="guide-grid">
+
+        <!-- Délai de livraison -->
+        <div class="guide-card">
+          <h3>A. Délai de livraison</h3>
+          <table class="guide-table">
+            <thead><tr><th>Note</th><th>Niveau</th><th>Seuil</th></tr></thead>
+            <tbody>
+              <tr><td>5</td><td>Très performant</td><td>≥ 95% des livraisons à temps</td></tr>
+              <tr><td>4</td><td>Performant</td><td>90% – 94%</td></tr>
+              <tr><td>3</td><td>Moyen</td><td>80% – 89%</td></tr>
+              <tr><td>2</td><td>Faible</td><td>70% – 79%</td></tr>
+              <tr><td>1</td><td>Critique</td><td>&lt; 70%</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Qualité -->
+        <div class="guide-card">
+          <h3>B. Qualité</h3>
+          <table class="guide-table">
+            <thead><tr><th>Note</th><th>Niveau</th><th>Seuil</th></tr></thead>
+            <tbody>
+              <tr><td>5</td><td>Très performant</td><td>≥ 98% conforme</td></tr>
+              <tr><td>4</td><td>Performant</td><td>95% – 97%</td></tr>
+              <tr><td>3</td><td>Moyen</td><td>90% – 94%</td></tr>
+              <tr><td>2</td><td>Faible</td><td>80% – 89%</td></tr>
+              <tr><td>1</td><td>Critique</td><td>&lt; 80%</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Quantité -->
+        <div class="guide-card">
+          <h3>C. Quantité</h3>
+          <table class="guide-table">
+            <thead><tr><th>Note</th><th>Niveau</th><th>Seuil</th></tr></thead>
+            <tbody>
+              <tr><td>5</td><td>Très performant</td><td>≥ 100% des quantités conformes</td></tr>
+              <tr><td>4</td><td>Performant</td><td>95% – 99%</td></tr>
+              <tr><td>3</td><td>Moyen</td><td>90% – 94%</td></tr>
+              <tr><td>2</td><td>Faible</td><td>80% – 89%</td></tr>
+              <tr><td>1</td><td>Critique</td><td>&lt; 80%</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Traitement des réclamations -->
+        <div class="guide-card">
+          <h3>D. Traitement des réclamations</h3>
+          <table class="guide-table">
+            <thead><tr><th>Note</th><th>Niveau</th><th>Seuil</th></tr></thead>
+            <tbody>
+              <tr><td>5</td><td>Très performant</td><td>≥ 95%</td></tr>
+              <tr><td>4</td><td>Performant</td><td>90% – 94%</td></tr>
+              <tr><td>3</td><td>Moyen</td><td>80% – 89%</td></tr>
+              <tr><td>2</td><td>Faible</td><td>70% – 79%</td></tr>
+              <tr><td>1</td><td>Critique</td><td>&lt; 70%</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Réactivité aux réclamations -->
+        <div class="guide-card">
+          <h3>E. Réactivité aux réclamations</h3>
+          <table class="guide-table">
+            <thead><tr><th>Note</th><th>Niveau</th><th>Seuil</th></tr></thead>
+            <tbody>
+              <tr><td>5</td><td>Très performant</td><td>≥ 90%</td></tr>
+              <tr><td>4</td><td>Performant</td><td>80% – 89%</td></tr>
+              <tr><td>3</td><td>Moyen</td><td>70% – 79%</td></tr>
+              <tr><td>2</td><td>Faible</td><td>60% – 69%</td></tr>
+              <tr><td>1</td><td>Critique</td><td>&lt; 60%</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Adaptabilité -->
+        <div class="guide-card guide-card--highlight">
+          <h3>F. Adaptabilité aux changements de délai</h3>
+          <p class="guide-note">⚠ Seules les notes 1, 3 et 5 sont autorisées pour ce critère.</p>
+          <table class="guide-table">
+            <thead><tr><th>Note</th><th>Niveau</th><th>Seuil</th></tr></thead>
+            <tbody>
+              <tr><td>5</td><td>Très performant</td><td>100%</td></tr>
+              <tr><td>3</td><td>Moyen</td><td>50%</td></tr>
+              <tr><td>1</td><td>Critique</td><td>0%</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+
+      <!-- Checkbox acknowledgment -->
+      <div class="guide-acknowledge">
+        <label class="checkbox-label" for="guideCheckbox">
+          <input type="checkbox" id="guideCheckbox">
+          <span class="checkbox-custom"></span>
+          <span>J'ai lu et compris le guide de notation</span>
+        </label>
+      </div>
+    </section>
+
+    <!-- ===== EVALUATION FORM (disabled until guide acknowledged) ===== -->
+    <div id="evaluationWrapper" class="evaluation-wrapper evaluation-wrapper--locked">
+
+      <div class="locked-overlay" id="lockedOverlay">
+        <p>Veuillez lire le guide de notation et cocher la case de confirmation pour accéder au formulaire d'évaluation.</p>
+      </div>
+
+      <!-- ===== GENERAL INFORMATION ===== -->
+      <section class="card info-section">
+        <h2>Informations Générales</h2>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="evalDate">Date de l'évaluation <span class="required">*</span></label>
+            <input type="date" id="evalDate" required>
+          </div>
+          <div class="form-group">
+            <label for="supplierName">Fournisseur <span class="required">*</span></label>
+            <input type="text" id="supplierName" placeholder="Nom du fournisseur" required>
+          </div>
+          <div class="form-group">
+            <label>Origine <span class="required">*</span></label>
+            <div class="radio-group">
+              <label class="radio-label">
+                <input type="radio" name="origin" value="Local">
+                <span class="radio-custom"></span>
+                Local
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="origin" value="Import">
+                <span class="radio-custom"></span>
+                Import
+              </label>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== EVALUATION TABLE ===== -->
+      <section class="card eval-section">
+        <h2>Tableau d'Évaluation</h2>
+        <div class="table-responsive">
+          <table class="eval-table" id="evalTable">
+            <thead>
+              <tr>
+                <th class="col-num">#</th>
+                <th class="col-critere">Critère</th>
+                <th class="col-niveau">Niveau attendu</th>
+                <th class="col-note">Note</th>
+                <th class="col-poids">Poids</th>
+                <th class="col-score">Score</th>
+              </tr>
+            </thead>
+            <tbody id="evalTableBody">
+              <!-- Populated by JavaScript -->
+            </tbody>
+            <tfoot>
+              <tr class="total-row">
+                <td colspan="4" class="total-label">Taux de performance global</td>
+                <td class="total-poids" id="totalPoids">—</td>
+                <td class="total-score" id="totalScore">—</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </section>
+
+      <!-- ===== VALIDATION MESSAGES ===== -->
+      <div class="validation-messages" id="validationMessages"></div>
+
+      <!-- ===== ACTION BUTTONS ===== -->
+      <div class="actions">
+        <button type="button" class="btn btn--primary" id="btnCalculate">Calculer</button>
+        <button type="button" class="btn btn--secondary" id="btnReset">Réinitialiser</button>
+        <button type="button" class="btn btn--outline" id="btnPrint">Imprimer</button>
+      </div>
+
+      <!-- ===== RESULTS SECTION ===== -->
+      <section class="card results-section" id="resultsSection" style="display:none;">
+        <h2>Résultats de l'Évaluation</h2>
+        <div class="results-grid">
+          <div class="result-item">
+            <span class="result-label">Fournisseur</span>
+            <span class="result-value" id="resultSupplier">—</span>
+          </div>
+          <div class="result-item">
+            <span class="result-label">Date</span>
+            <span class="result-value" id="resultDate">—</span>
+          </div>
+          <div class="result-item">
+            <span class="result-label">Origine</span>
+            <span class="result-value" id="resultOrigin">—</span>
+          </div>
+          <div class="result-item result-item--highlight">
+            <span class="result-label">Taux de performance</span>
+            <span class="result-value result-value--large" id="resultRate">—</span>
+          </div>
+        </div>
+        <div class="result-classification" id="resultClassification">
+          <div class="badge" id="resultBadge">—</div>
+          <div class="classification-details">
+            <p><strong>Catégorie :</strong> <span id="resultCategory">—</span></p>
+            <p><strong>Niveau de satisfaction :</strong> <span id="resultSatisfaction">—</span></p>
+            <p class="decision-text"><strong>Décision :</strong> <span id="resultDecision">—</span></p>
+          </div>
+        </div>
+      </section>
+
+    </div><!-- /evaluationWrapper -->
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <p>DSES — Fiche d'Évaluation Fournisseur &copy; 2026</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

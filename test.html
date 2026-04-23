@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head><title>DSES Test</title></head>
+<body>
+<h2>Auto-filling DSES form...</h2>
+<script>
+// Open the main page in an iframe and fill it
+const w = window.open('/index.html', '_self');
+setTimeout(function() {
+  // Check guide
+  document.getElementById('guideCheckbox').checked = true;
+  document.getElementById('guideCheckbox').dispatchEvent(new Event('change'));
+  
+  // Fill info
+  document.getElementById('supplierName').value = 'Fournisseur Test SA';
+  document.querySelector('input[name="origin"][value="Local"]').checked = true;
+  
+  // Fill notes
+  var notes = {delai:'4', quantite:'4', qualite:'5', traitement:'4', reactivite:'4', adaptabilite:'5'};
+  for (var key in notes) {
+    var sel = document.getElementById('note_' + key);
+    sel.value = notes[key];
+    sel.dispatchEvent(new Event('change'));
+  }
+  
+  // Click calculate
+  document.getElementById('btnCalculate').click();
+}, 1000);
+</script>
+</body>
+</html>
